@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mingyeong Kang - El Romance de Iseop</title>
+
+  <!-- Bootstrap y jQuery -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap-theme.min.css"/>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Íconos -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+
+  <style>
+    :root {
+      --pomp-and-power: rgba(100, 76, 156, 0.85);
+      --feldgrau: rgba(47, 10, 88, 0.9);
+      --ash-gray: rgba(255, 255, 255, 0.909);
+    }
+
+    body {
+      background: url("Jibaku shounen.jpg") no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      background-color: var(--ash-gray);
+      border-radius: 15px;
+      max-width: 900px;
+      margin: 50px auto;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      padding: 30px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .header img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 5px solid var(--feldgrau);
+      object-fit: cover;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 38px;
+      color: var(--feldgrau);
+    }
+
+    h2 {
+      color: #555;
+      font-weight: normal;
+      font-style: italic;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    td {
+      padding: 10px;
+      vertical-align: top;
+    }
+
+    .section-title {
+      font-weight: bold;
+      color: #000;
+      background-color: rgba(174, 160, 240, 0.2);
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+
+    .label {
+      color: gray;
+      width: 40%;
+    }
+
+    .info {
+      color: #000;
+      width: 60%;
+    }
+
+    .bio {
+      margin-top: 25px;
+      background-color: rgba(214, 200, 255, 0.3);
+      border-left: 5px solid var(--feldgrau);
+      border-radius: 8px;
+      padding: 15px;
+      font-style: italic;
+      color: #333;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 25px;
+      color: #777;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <!-- Contenido principal -->
+  <div class="container">
+    <div class="header">
+      <img src="https://i.pinimg.com/originals/d0/a0/75/d0a0759e5029c9117a8479e6285930ac.png" alt="Mingyeong Kang">
+      <h1>Mingyeong Kang</h1>
+      <h2>Diseñadora e Ilustradora - El Romance de Iseop</h2>
+    </div>
+
+    <table>
+      <tr>
+        <td colspan="2" class="section-title">
+          <i class="fa fa-user"></i> INFORMACIÓN BÁSICA
+        </td>
+      </tr>
+      <tr>
+        <td class="label">
+          <p>Nombre completo</p>
+          <p>Edad</p>
+          <p>Altura</p>
+          <p>Peso</p>
+          <p>Color favorito</p>
+          <p>Tipo de sangre</p>
+          <p>Signo zodiacal</p>
+          <p>Estado civil</p>
+          <p>Escolaridad</p>
+        </td>
+        <td class="info">
+          <p>Mingyeong Kang</p>
+          <p>26 años</p>
+          <p>1.67 m</p>
+          <p>52 kg</p>
+          <p>Lila pastel</p>
+          <p>A+</p>
+          <p>Libra</p>
+          <p>Soltera</p>
+          <p>Licenciatura en Diseño Visual - Universidad Nacional de Seúl</p>
+        </td>
+      </tr>
+    </table>
+
+    <table>
+      <tr>
+        <td colspan="2" class="section-title">
+          <i class="fa fa-check-square"></i> INFORMACIÓN DE EMPLEO
+        </td>
+      </tr>
+      <tr>
+        <td class="label">
+          <p>Estado del empleo</p>
+          <p>Salario mensual</p>
+          <p>Ocupación</p>
+          <p>Nombre de la empresa</p>
+          <p>Tamaño de la empresa</p>
+          <p>Industria</p>
+        </td>
+        <td class="info">
+          <p>Freelance / Tiempo parcial</p>
+          <p>₩3,200,000 (won coreano)</p>
+          <p>Diseñadora e ilustradora digital</p>
+          <p>Studio Luma (proyectos creativos)</p>
+          <p>10 - 50 empleados</p>
+          <p>Arte, diseño y medios digitales</p>
+        </td>
+      </tr>
+    </table>
+
+    <div class="bio">
+      Mingyeong Kang es una joven creativa, apasionada por el arte y el diseño visual.  
+      Desde pequeña mostró interés por la ilustración y la moda, lo que la llevó a estudiar diseño.  
+      En el webtoon <strong>“El Romance de Iseop”</strong>, es conocida por su personalidad amable, 
+      reflexiva y su estética impecable. Es una mujer trabajadora que combina la sensibilidad artística 
+      con la determinación profesional.  
+      Le gustan los colores suaves, los lugares tranquilos y el café con leche mientras trabaja en sus bocetos.  
+      Su meta es abrir su propio estudio de arte y convertirse en una referente del diseño emocional en Corea.
+    </div>
+
+    <div class="footer">
+      💜 Perfil de personaje creado por Lauu 💐 | Inspirado en *El Romance de Iseop*  
+      <br><br>
+      <a href="laura.html" class="btn btn-primary">Volver a la pagina principal</a>
+    </div>
+  </div>
+</body>
+</html>
